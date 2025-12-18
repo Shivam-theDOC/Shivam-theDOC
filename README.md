@@ -30,7 +30,7 @@ Currently working in an enterprise environment and actively looking to grow in a
 
 ---
 
-### 🚀 Featured Projects
+### 🧑‍💻 Featured Projects
 
 **Scalable Node.js Backend API**  
 JWT authentication, role-based access, rate limiting, centralized error handling  
