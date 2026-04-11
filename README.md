@@ -17,6 +17,9 @@ Currently working in an enterprise environment and actively looking to grow in a
 **Backend**  
 ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat&logo=node.js)
 ![Express](https://img.shields.io/badge/Express-0D1117?style=flat&logo=express)
+![Java](https://img.shields.io/badge/Java-0D1117?style=flat&logo=openjdk)
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat&logo=python)
+
 
 **Databases**  
 ![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat&logo=mongodb)
