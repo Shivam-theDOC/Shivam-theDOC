@@ -58,6 +58,6 @@ Bookmark AI chatbot conversations and navigate instantly
 
 ### 📫 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/your-linkedin
-- Portfolio: https://your-portfolio-link
-- Email: your@email.com
+- LinkedIn: www.linkedin.com/in/dev-shivamsingh
+- Portfolio: https://shivamsingh-devdoc.vercel.app/
+- Email: shiwamsingh23@gmail.com
